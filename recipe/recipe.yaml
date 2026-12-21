@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.22.0"
+  version: "2.23.0"
 
 package:
   name: pydantic-xml
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pydantic-xml/pydantic_xml-${{ version }}.tar.gz
-  sha256: 3f3382a0aaa5117e117541cdb4e5b6ceeaa7d9ffeea7b30e742a8b221589bca8
+  sha256: c2e869765aa98b9cc6e03a0c60d64948f25057f0103953e30c91d324f00e2291
 
 build:
   number: 0
